@@ -4,8 +4,6 @@
 
 Car Damage Detection is a deep learning-based computer vision application designed to identify and classify vehicle damage from uploaded images.
 
-![app](app_screenshot.jpg)
-
 The application uses a ResNet50 convolutional neural network (CNN) with transfer learning to classify vehicle images into six categories based on the location and type of damage.
 
 Built using PyTorch and Streamlit, the application provides an interactive interface where users can upload an image of a vehicle and receive a damage classification prediction.
